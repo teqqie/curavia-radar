@@ -133,7 +133,7 @@
   "frist": "2026-12-11",
   "art": "Ausschreibung",
   "titel": "Ausschreibung öffentlicher Personenverkehrsdienste im Linienbedarfsverkehr (On-Demand-Verkehr) im Main-Kinzig-Kreis und in der Stadt Hanau - zwei Gebietslose",
-  "zuletzt": "2026-11-15"
+  "zuletzt": "2026-12-01"
  },
  "da691966e43fb33c": {
   "fp": "b0f27c0a08ec",
@@ -142,5 +142,21 @@
   "art": "Vorinformation",
   "titel": "Veröffentlichung nach Artikel 7 Absatz 2 der Verordnung (EG) 1370/2007 vom 23.10.2007 über die beabsichtigte Einleitung eines Verhandlungsverfahrens ohne Aufruf zum Wettbewerb über die interimsweise Erbringung von Verkehrsleistungen im Teilnetz Dreieich für 2 Jahre.",
   "zuletzt": "2026-11-26"
+ },
+ "c6c2cefc25860835": {
+  "fp": "e50533230c2b",
+  "erstmals": "2026-12-01",
+  "frist": "2026-12-15",
+  "art": "Ausschreibung",
+  "titel": "Vergabe Linienbedarfsverkehr Kelkheim (On-Demand-Verkehr „Colibri“)",
+  "zuletzt": "2026-12-01"
+ },
+ "2d00163d31bfd270": {
+  "fp": "ed0c8aa6e880",
+  "erstmals": "2026-12-01",
+  "frist": "2027-01-04",
+  "art": "Ausschreibung",
+  "titel": "Ersatzverkehre HLK Köln Koblenz 2028",
+  "zuletzt": "2026-12-01"
  }
 }
