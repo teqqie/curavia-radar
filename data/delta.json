@@ -1,88 +1,9 @@
 {
- "erstellt": "2026-12-01T05:51:08+00:00",
+ "erstellt": "2026-12-02T13:07:45+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
   "ted"
  ],
- "eintraege": [
-  {
-   "quelle": "Datenservice",
-   "id": "DS-44ffbde3-c79b-4015-ad93-da957b13d2a2",
-   "titel": "Vergabe Linienbedarfsverkehr Kelkheim (On-Demand-Verkehr „Colibri“)",
-   "auftraggeber": "MTV Main-Taunus-Verkehrsgesellschaft mbH",
-   "art": "Ausschreibung",
-   "verfahren": "Open",
-   "nuts": [
-    "DE71A"
-   ],
-   "plz": [],
-   "orte": [],
-   "region": "Main-Taunus-Kreis",
-   "prioritaet": 2,
-   "cpv": [
-    "60112000"
-   ],
-   "frist": "2026-12-15",
-   "frist_quelle": "eForms (Angebotsfrist)",
-   "wert": null,
-   "lose": 1,
-   "veroeffentlicht": "2026-11-29",
-   "link": "https://www.subreport.de/E33829296",
-   "datenservice_api": "https://oeffentlichevergabe.de/api/notices/44ffbde3-c79b-4015-ad93-da957b13d2a2?format=ocds&noticeVersion=01",
-   "beschreibung": "Verkehrsleistungen im Linienbedarfsverkehr Kelkheim",
-   "bereich": "Straße",
-   "entfernung_km": 24,
-   "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "offen",
-   "key": "c6c2cefc25860835",
-   "quellen": [
-    "Datenservice",
-    "TED"
-   ],
-   "weitere_ids": [
-    "TED-831920-2026"
-   ],
-   "delta": "neu"
-  },
-  {
-   "quelle": "TED",
-   "id": "TED-834924-2026",
-   "titel": "Ersatzverkehre HLK Köln Koblenz 2028",
-   "auftraggeber": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-   "art": "Ausschreibung",
-   "verfahren": "cn-standard",
-   "nuts": [
-    "DE712"
-   ],
-   "plz": [
-    "bundesweit"
-   ],
-   "orte": [
-    "bundesweit"
-   ],
-   "region": "Frankfurt am Main",
-   "prioritaet": 2,
-   "cpv": [
-    "60200000",
-    "60200000"
-   ],
-   "bereich": "Schiene",
-   "frist": "2027-01-04",
-   "frist_quelle": "TED",
-   "wert": null,
-   "lose": null,
-   "veroeffentlicht": "2026-12-01",
-   "link": "https://ted.europa.eu/de/notice/834924-2026/html",
-   "beschreibung": "",
-   "entfernung_km": 17,
-   "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "offen",
-   "key": "2d00163d31bfd270",
-   "quellen": [
-    "TED"
-   ],
-   "delta": "neu"
-  }
- ]
+ "eintraege": []
 }
