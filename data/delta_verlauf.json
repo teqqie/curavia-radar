@@ -1,5 +1,53 @@
 [
  {
+  "erstellt": "2026-12-03T17:20:34+00:00",
+  "gepruefte_quellen": [
+   "datenservice",
+   "ted"
+  ],
+  "eintraege": [
+   {
+    "quelle": "Datenservice",
+    "id": "DS-26101990",
+    "titel": "10055203-Shuttleservice GIZ Eschborn",
+    "auftraggeber": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "art": "Ausschreibung",
+    "verfahren": "Public announcement",
+    "nuts": [
+     "DE7"
+    ],
+    "plz": [
+     "65760"
+    ],
+    "orte": [
+     "65760 Eschborn"
+    ],
+    "region": "Hessen",
+    "prioritaet": 2,
+    "cpv": [
+     "60140000-1"
+    ],
+    "frist": "2026-12-23",
+    "frist_quelle": "eForms (Angebotsfrist)",
+    "wert": null,
+    "lose": 1,
+    "veroeffentlicht": "2026-12-02",
+    "link": "https://ausschreibungen.giz.de/Satellite/notice/CXTRYY6DYMUY3R8C",
+    "datenservice_api": "https://oeffentlichevergabe.de/api/notices/26101990?format=ocds&noticeVersion=1",
+    "beschreibung": "10055203-Shuttleservice GIZ Eschborn",
+    "bereich": "Straße",
+    "entfernung_km": 13,
+    "ort_genauigkeit": "PLZ des Leistungsorts",
+    "frist_status": "offen",
+    "key": "83e830dc3bb50910",
+    "quellen": [
+     "Datenservice"
+    ],
+    "delta": "neu"
+   }
+  ]
+ },
+ {
   "erstellt": "2026-12-02T13:07:45+00:00",
   "gepruefte_quellen": [
    "datenservice",
@@ -218,14 +266,6 @@
  },
  {
   "erstellt": "2026-11-19T22:41:00+00:00",
-  "gepruefte_quellen": [
-   "datenservice",
-   "ted"
-  ],
-  "eintraege": []
- },
- {
-  "erstellt": "2026-11-18T22:37:14+00:00",
   "gepruefte_quellen": [
    "datenservice",
    "ted"
