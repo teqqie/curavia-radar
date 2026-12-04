@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-03T17:20:34+00:00",
+ "erstellt": "2026-12-04T22:33:20+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
@@ -7,43 +7,47 @@
  ],
  "eintraege": [
   {
-   "quelle": "Datenservice",
-   "id": "DS-26101990",
-   "titel": "10055203-Shuttleservice GIZ Eschborn",
-   "auftraggeber": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
-   "art": "Ausschreibung",
-   "verfahren": "Public announcement",
+   "quelle": "TED",
+   "id": "TED-843706-2026",
+   "titel": "Vorabbekanntmachung gemäß Artikel 7 Absatz 2 VO (EG) 1370/2007 zur beabsichtigten Vergabe des Linienbündels LLW Nord als Öffentlicher Dienstleistungsauftrag im Buspersonennahverkehr (BPNV) im Sinne der Verordnung (EG) 1370/2007 vom 23.10.2007",
+   "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
+   "art": "Vorinformation",
+   "verfahren": "pin-tran",
    "nuts": [
-    "DE7"
+    "DE723",
+    "DEB1B"
    ],
-   "plz": [
-    "65760"
-   ],
+   "plz": [],
    "orte": [
-    "65760 Eschborn"
+    "Hofheim am Taunus"
    ],
-   "region": "Hessen",
-   "prioritaet": 2,
+   "region": "Limburg-Weilburg, Rhein-Lahn-Kreis",
+   "prioritaet": 1,
    "cpv": [
-    "60140000-1"
+    "60112000",
+    "60112000"
    ],
-   "frist": "2026-12-23",
-   "frist_quelle": "eForms (Angebotsfrist)",
-   "wert": null,
-   "lose": 1,
-   "veroeffentlicht": "2026-12-02",
-   "link": "https://ausschreibungen.giz.de/Satellite/notice/CXTRYY6DYMUY3R8C",
-   "datenservice_api": "https://oeffentlichevergabe.de/api/notices/26101990?format=ocds&noticeVersion=1",
-   "beschreibung": "10055203-Shuttleservice GIZ Eschborn",
    "bereich": "Straße",
-   "entfernung_km": 13,
-   "ort_genauigkeit": "PLZ des Leistungsorts",
-   "frist_status": "offen",
-   "key": "83e830dc3bb50910",
+   "frist": "",
+   "frist_quelle": "",
+   "wert": null,
+   "lose": null,
+   "veroeffentlicht": "2026-12-04",
+   "link": "https://ted.europa.eu/de/notice/843706-2026/html",
+   "beschreibung": "",
+   "entfernung_km": 36,
+   "ort_genauigkeit": "Kreismitte (ungefähr)",
+   "frist_status": "unbekannt",
+   "key": "2e4db6e57d992950",
    "quellen": [
-    "Datenservice"
+    "TED"
    ],
-   "delta": "neu"
+   "weitere_ids": [
+    "TED-845874-2026",
+    "TED-846219-2026"
+   ],
+   "delta": "geändert",
+   "aenderung": "Angaben geändert"
   }
  ]
 }

@@ -1,5 +1,57 @@
 [
  {
+  "erstellt": "2026-12-04T22:33:20+00:00",
+  "gepruefte_quellen": [
+   "datenservice",
+   "ted"
+  ],
+  "eintraege": [
+   {
+    "quelle": "TED",
+    "id": "TED-843706-2026",
+    "titel": "Vorabbekanntmachung gemäß Artikel 7 Absatz 2 VO (EG) 1370/2007 zur beabsichtigten Vergabe des Linienbündels LLW Nord als Öffentlicher Dienstleistungsauftrag im Buspersonennahverkehr (BPNV) im Sinne der Verordnung (EG) 1370/2007 vom 23.10.2007",
+    "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
+    "art": "Vorinformation",
+    "verfahren": "pin-tran",
+    "nuts": [
+     "DE723",
+     "DEB1B"
+    ],
+    "plz": [],
+    "orte": [
+     "Hofheim am Taunus"
+    ],
+    "region": "Limburg-Weilburg, Rhein-Lahn-Kreis",
+    "prioritaet": 1,
+    "cpv": [
+     "60112000",
+     "60112000"
+    ],
+    "bereich": "Straße",
+    "frist": "",
+    "frist_quelle": "",
+    "wert": null,
+    "lose": null,
+    "veroeffentlicht": "2026-12-04",
+    "link": "https://ted.europa.eu/de/notice/843706-2026/html",
+    "beschreibung": "",
+    "entfernung_km": 36,
+    "ort_genauigkeit": "Kreismitte (ungefähr)",
+    "frist_status": "unbekannt",
+    "key": "2e4db6e57d992950",
+    "quellen": [
+     "TED"
+    ],
+    "weitere_ids": [
+     "TED-845874-2026",
+     "TED-846219-2026"
+    ],
+    "delta": "geändert",
+    "aenderung": "Angaben geändert"
+   }
+  ]
+ },
+ {
   "erstellt": "2026-12-03T17:20:34+00:00",
   "gepruefte_quellen": [
    "datenservice",
@@ -258,14 +310,6 @@
  },
  {
   "erstellt": "2026-11-20T22:15:24+00:00",
-  "gepruefte_quellen": [
-   "datenservice",
-   "ted"
-  ],
-  "eintraege": []
- },
- {
-  "erstellt": "2026-11-19T22:41:00+00:00",
   "gepruefte_quellen": [
    "datenservice",
    "ted"
