@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-05T22:20:43+00:00",
+ "erstellt": "2026-12-06T22:23:22+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
@@ -7,48 +7,85 @@
  ],
  "eintraege": [
   {
-   "quelle": "Datenservice",
-   "id": "DS-a24891f7-b553-476f-b17b-58161431c581",
-   "titel": "Vorabbekanntmachung gemäß Artikel 7 Absatz 2 VO (EG) 1370/2007 zur beabsichtigten Vergabe des Linienbündels LLW Weiltal als Öffentlicher Dienstleistungsauftrag im Buspersonennahverkehr (BPNV) im Sinne der Verordnung (EG) 1370/2007 vom 23.10.2007",
+   "quelle": "TED",
+   "id": "TED-843706-2026",
+   "titel": "Vorabbekanntmachung gemäß Artikel 7 Absatz 2 VO (EG) 1370/2007 zur beabsichtigten Vergabe des Linienbündels LLW Nord als Öffentlicher Dienstleistungsauftrag im Buspersonennahverkehr (BPNV) im Sinne der Verordnung (EG) 1370/2007 vom 23.10.2007",
    "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
    "art": "Vorinformation",
-   "verfahren": "Competitive tendering (article 5(3) of Regulation 1370/2007) ",
+   "verfahren": "pin-tran",
    "nuts": [
-    "DE723"
+    "DE723",
+    "DEB1B"
    ],
    "plz": [],
-   "orte": [],
-   "region": "Limburg-Weilburg",
+   "orte": [
+    "Hofheim am Taunus"
+   ],
+   "region": "Limburg-Weilburg, Rhein-Lahn-Kreis",
    "prioritaet": 1,
    "cpv": [
+    "60112000",
     "60112000"
    ],
+   "bereich": "Straße",
    "frist": "",
    "frist_quelle": "",
    "wert": null,
-   "lose": 1,
+   "lose": null,
    "veroeffentlicht": "2026-12-04",
-   "link": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a24891f7-b553-476f-b17b-58161431c581",
-   "datenservice_api": "https://oeffentlichevergabe.de/api/notices/a24891f7-b553-476f-b17b-58161431c581?format=ocds&noticeVersion=01",
-   "beschreibung": "siehe Ziffer 5.1",
-   "bereich": "Straße",
+   "link": "https://ted.europa.eu/de/notice/843706-2026/html",
+   "beschreibung": "",
    "entfernung_km": 36,
    "ort_genauigkeit": "Kreismitte (ungefähr)",
    "frist_status": "unbekannt",
    "key": "2e4db6e57d992950",
    "quellen": [
-    "Datenservice",
     "TED"
    ],
    "weitere_ids": [
-    "DS-0f554990-a35d-4ed4-9e2f-c2ba490c9b42",
-    "DS-671364ea-04da-42ea-9362-da3770ed848b",
-    "TED-843706-2026",
     "TED-845874-2026",
     "TED-846219-2026"
    ],
    "delta": "geändert",
    "aenderung": "Angaben geändert"
+  },
+  {
+   "quelle": "Datenservice",
+   "id": "DS-4b10e9f0-b14f-43b4-96b2-64b68de4565b",
+   "titel": "Linienbündel Groß-Umstadt",
+   "auftraggeber": "Darmstadt-Dieburger Nahverkehrsorganisation - DADINA -",
+   "art": "Ausschreibung",
+   "verfahren": "Open",
+   "nuts": [
+    "DE716"
+   ],
+   "plz": [],
+   "orte": [
+    "Darmstadt-Dieburg"
+   ],
+   "region": "Darmstadt-Dieburg",
+   "prioritaet": 3,
+   "cpv": [
+    "60112000"
+   ],
+   "frist": "2026-12-14",
+   "frist_quelle": "eForms (Angebotsfrist)",
+   "wert": null,
+   "lose": 1,
+   "veroeffentlicht": "2026-12-05",
+   "link": "https://www.dtvp.de/Satellite/notice/CXP4DFHMQ5V/documents",
+   "datenservice_api": "https://oeffentlichevergabe.de/api/notices/4b10e9f0-b14f-43b4-96b2-64b68de4565b?format=ocds&noticeVersion=01",
+   "beschreibung": "Personenbeförderungsleistungen im Linienbündel \"Groß-Umstadt\"",
+   "bereich": "Straße",
+   "entfernung_km": 47,
+   "ort_genauigkeit": "Kreismitte (ungefähr)",
+   "frist_status": "offen",
+   "key": "deb286a93b8a5caf",
+   "quellen": [
+    "Datenservice"
+   ],
+   "delta": "geändert",
+   "aenderung": "Frist geändert: 2026-12-07 → 2026-12-14"
   }
  ]
 }
