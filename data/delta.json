@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-06T22:23:22+00:00",
+ "erstellt": "2026-12-08T04:27:34+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
@@ -7,52 +7,9 @@
  ],
  "eintraege": [
   {
-   "quelle": "TED",
-   "id": "TED-843706-2026",
-   "titel": "Vorabbekanntmachung gemäß Artikel 7 Absatz 2 VO (EG) 1370/2007 zur beabsichtigten Vergabe des Linienbündels LLW Nord als Öffentlicher Dienstleistungsauftrag im Buspersonennahverkehr (BPNV) im Sinne der Verordnung (EG) 1370/2007 vom 23.10.2007",
-   "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
-   "art": "Vorinformation",
-   "verfahren": "pin-tran",
-   "nuts": [
-    "DE723",
-    "DEB1B"
-   ],
-   "plz": [],
-   "orte": [
-    "Hofheim am Taunus"
-   ],
-   "region": "Limburg-Weilburg, Rhein-Lahn-Kreis",
-   "prioritaet": 1,
-   "cpv": [
-    "60112000",
-    "60112000"
-   ],
-   "bereich": "Straße",
-   "frist": "",
-   "frist_quelle": "",
-   "wert": null,
-   "lose": null,
-   "veroeffentlicht": "2026-12-04",
-   "link": "https://ted.europa.eu/de/notice/843706-2026/html",
-   "beschreibung": "",
-   "entfernung_km": 36,
-   "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "unbekannt",
-   "key": "2e4db6e57d992950",
-   "quellen": [
-    "TED"
-   ],
-   "weitere_ids": [
-    "TED-845874-2026",
-    "TED-846219-2026"
-   ],
-   "delta": "geändert",
-   "aenderung": "Angaben geändert"
-  },
-  {
    "quelle": "Datenservice",
-   "id": "DS-4b10e9f0-b14f-43b4-96b2-64b68de4565b",
-   "titel": "Linienbündel Groß-Umstadt",
+   "id": "DS-9729eb7f-a3ec-48bc-93e5-5e6ee95152fa",
+   "titel": "Linienbündel Babenhausen",
    "auftraggeber": "Darmstadt-Dieburger Nahverkehrsorganisation - DADINA -",
    "art": "Ausschreibung",
    "verfahren": "Open",
@@ -72,17 +29,21 @@
    "frist_quelle": "eForms (Angebotsfrist)",
    "wert": null,
    "lose": 1,
-   "veroeffentlicht": "2026-12-05",
-   "link": "https://www.dtvp.de/Satellite/notice/CXP4DFHMQ5V/documents",
-   "datenservice_api": "https://oeffentlichevergabe.de/api/notices/4b10e9f0-b14f-43b4-96b2-64b68de4565b?format=ocds&noticeVersion=01",
-   "beschreibung": "Personenbeförderungsleistungen im Linienbündel \"Groß-Umstadt\"",
+   "veroeffentlicht": "2026-12-06",
+   "link": "https://www.dtvp.de/Satellite/notice/CXP4DFHMT92/documents",
+   "datenservice_api": "https://oeffentlichevergabe.de/api/notices/9729eb7f-a3ec-48bc-93e5-5e6ee95152fa?format=ocds&noticeVersion=01",
+   "beschreibung": "Personenbeförderungsleistungen im Linienbündel \"Babenhausen\"",
    "bereich": "Straße",
    "entfernung_km": 47,
    "ort_genauigkeit": "Kreismitte (ungefähr)",
    "frist_status": "offen",
-   "key": "deb286a93b8a5caf",
+   "key": "e7820ee24c95a75c",
    "quellen": [
-    "Datenservice"
+    "Datenservice",
+    "TED"
+   ],
+   "weitere_ids": [
+    "TED-849440-2026"
    ],
    "delta": "geändert",
    "aenderung": "Frist geändert: 2026-12-07 → 2026-12-14"
