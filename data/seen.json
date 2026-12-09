@@ -117,7 +117,7 @@
   "frist": "2026-12-14",
   "art": "Ausschreibung",
   "titel": "Linienbündel Babenhausen",
-  "zuletzt": "2026-12-08"
+  "zuletzt": "2026-12-09"
  },
  "deb286a93b8a5caf": {
   "fp": "ac33c8755d51",
@@ -125,7 +125,7 @@
   "frist": "2026-12-14",
   "art": "Ausschreibung",
   "titel": "Linienbündel Groß-Umstadt",
-  "zuletzt": "2026-12-08"
+  "zuletzt": "2026-12-09"
  },
  "17c90e6c04231a34": {
   "fp": "0d530bb9ac6d",
@@ -166,5 +166,13 @@
   "art": "Ausschreibung",
   "titel": "10055203-Shuttleservice GIZ Eschborn",
   "zuletzt": "2026-12-03"
+ },
+ "d9287c11f7b7926b": {
+  "fp": "fbd176e21ce6",
+  "erstmals": "2026-12-09",
+  "frist": "",
+  "art": "Vorinformation",
+  "titel": "Vergabe Bündel K",
+  "zuletzt": "2026-12-09"
  }
 }

@@ -1,31 +1,31 @@
 {
  "datenservice": {
-  "status": "erfolgreich",
-  "geprueft_tage": [
-   "2026-12-06",
-   "2026-12-07"
+  "status": "nicht erreichbar",
+  "geprueft_tage": [],
+  "fehlgeschlagen": [
+   "2026-12-08 (https://oeffentlichevergabe.de/api/notice-exports?pubDay=2026-12-08&format=ocds.)"
   ],
-  "fehlgeschlagen": [],
   "noch_nicht_verfuegbar": [],
   "nicht_verfuegbar_tage": [],
-  "failed_days": [],
+  "failed_days": [
+   "2026-12-08"
+  ],
   "last_ok_day": "2026-12-07",
-  "bekanntmachungen_gelesen": 685,
-  "treffer": 1,
-  "lauf": "2026-12-08T04:27:34+00:00",
-  "letzte_erfolgreiche_aktualisierung": "2026-12-08T04:27:34+00:00"
+  "bekanntmachungen_gelesen": 0,
+  "treffer": 0,
+  "lauf": "2026-12-09T01:20:14+00:00"
  },
  "ted": {
   "status": "erfolgreich",
-  "seit": "2026-12-04",
-  "bekanntmachungen_gelesen": 9,
-  "treffer": 5,
-  "last_ok_day": "2026-12-08",
-  "lauf": "2026-12-08T04:27:34+00:00",
-  "letzte_erfolgreiche_aktualisierung": "2026-12-08T04:27:34+00:00"
+  "seit": "2026-12-06",
+  "bekanntmachungen_gelesen": 6,
+  "treffer": 3,
+  "last_ok_day": "2026-12-09",
+  "lauf": "2026-12-09T01:20:14+00:00",
+  "letzte_erfolgreiche_aktualisierung": "2026-12-09T01:20:14+00:00"
  },
- "erstellt": "2026-12-08T04:27:34+00:00",
- "gesamtstatus": "erfolgreich",
+ "erstellt": "2026-12-09T01:20:14+00:00",
+ "gesamtstatus": "teilweise",
  "gueltig": true,
  "hinweis": "delta.json enthält nur Treffer der Quellen mit Status erfolgreich/teilweise. Quellen mit 'nicht erreichbar' wurden in diesem Lauf NICHT geprüft.",
  "delta_anzahl": 1,
