@@ -1,42 +1,43 @@
 {
- "erstellt": "2026-12-09T01:20:14+00:00",
+ "erstellt": "2026-12-10T05:44:57+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
+  "datenservice",
   "ted"
  ],
  "eintraege": [
   {
    "quelle": "TED",
-   "id": "TED-854112-2026",
-   "titel": "Vergabe Bündel K",
-   "auftraggeber": "traffiQ - Lokale Nahverkehrsgesellschaft mbH",
-   "art": "Vorinformation",
-   "verfahren": "pin-only",
+   "id": "TED-858672-2026",
+   "titel": "Bundesweiter DFS-Niederlassungsverkehr",
+   "auftraggeber": "DFS Deutsche Flugsicherung GmbH",
+   "art": "Ausschreibung",
+   "verfahren": "cn-standard",
    "nuts": [
-    "DE712"
+    "DE71C"
    ],
    "plz": [],
    "orte": [
-    "Frankfurt"
+    "Langen"
    ],
-   "region": "Frankfurt am Main",
+   "region": "Kreis Offenbach",
    "prioritaet": 2,
    "cpv": [
-    "60112000",
-    "60112000"
+    "60000000",
+    "60000000"
    ],
    "bereich": "Straße",
-   "frist": "",
-   "frist_quelle": "",
+   "frist": "2026-09-25",
+   "frist_quelle": "TED",
    "wert": null,
    "lose": null,
-   "veroeffentlicht": "2026-12-09",
-   "link": "https://ted.europa.eu/de/notice/854112-2026/html",
+   "veroeffentlicht": "2026-12-10",
+   "link": "https://ted.europa.eu/de/notice/858672-2026/html",
    "beschreibung": "",
-   "entfernung_km": 17,
+   "entfernung_km": 29,
    "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "unbekannt",
-   "key": "d9287c11f7b7926b",
+   "frist_status": "abgelaufen",
+   "key": "c47434135dfd0fbd",
    "quellen": [
     "TED"
    ],

@@ -117,7 +117,7 @@
   "frist": "2026-12-14",
   "art": "Ausschreibung",
   "titel": "Linienbündel Babenhausen",
-  "zuletzt": "2026-12-09"
+  "zuletzt": "2026-12-10"
  },
  "deb286a93b8a5caf": {
   "fp": "ac33c8755d51",
@@ -125,7 +125,7 @@
   "frist": "2026-12-14",
   "art": "Ausschreibung",
   "titel": "Linienbündel Groß-Umstadt",
-  "zuletzt": "2026-12-09"
+  "zuletzt": "2026-12-10"
  },
  "17c90e6c04231a34": {
   "fp": "0d530bb9ac6d",
@@ -173,6 +173,14 @@
   "frist": "",
   "art": "Vorinformation",
   "titel": "Vergabe Bündel K",
-  "zuletzt": "2026-12-09"
+  "zuletzt": "2026-12-10"
+ },
+ "c47434135dfd0fbd": {
+  "fp": "3eccbd29734f",
+  "erstmals": "2026-12-10",
+  "frist": "2026-09-25",
+  "art": "Ausschreibung",
+  "titel": "Bundesweiter DFS-Niederlassungsverkehr",
+  "zuletzt": "2026-12-10"
  }
 }
