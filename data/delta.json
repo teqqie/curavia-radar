@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-12-10T05:44:57+00:00",
+ "erstellt": "2026-12-11T07:39:00+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
@@ -8,36 +8,77 @@
  "eintraege": [
   {
    "quelle": "TED",
-   "id": "TED-858672-2026",
-   "titel": "Bundesweiter DFS-Niederlassungsverkehr",
-   "auftraggeber": "DFS Deutsche Flugsicherung GmbH",
+   "id": "TED-860945-2026",
+   "titel": "Ausschreibung öffentlicher Personenverkehrsdienste im Linienbedarfsverkehr (On-Demand-Verkehr) im Main-Kinzig-Kreis und in der Stadt Hanau - zwei Gebietslose",
+   "auftraggeber": "Hanauer Straßenbahn GmbH",
    "art": "Ausschreibung",
    "verfahren": "cn-standard",
    "nuts": [
-    "DE71C"
+    "DE719"
    ],
    "plz": [],
    "orte": [
-    "Langen"
+    "Hanau"
    ],
-   "region": "Kreis Offenbach",
-   "prioritaet": 2,
+   "region": "Main-Kinzig-Kreis",
+   "prioritaet": 3,
    "cpv": [
-    "60000000",
-    "60000000"
+    "60140000",
+    "60140000",
+    "60140000"
    ],
    "bereich": "Straße",
-   "frist": "2026-09-25",
+   "frist": "2026-12-14",
    "frist_quelle": "TED",
    "wert": null,
    "lose": null,
-   "veroeffentlicht": "2026-12-10",
-   "link": "https://ted.europa.eu/de/notice/858672-2026/html",
+   "veroeffentlicht": "2026-12-11",
+   "link": "https://ted.europa.eu/de/notice/860945-2026/html",
    "beschreibung": "",
-   "entfernung_km": 29,
+   "entfernung_km": 41,
    "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "abgelaufen",
-   "key": "c47434135dfd0fbd",
+   "frist_status": "offen",
+   "key": "17c90e6c04231a34",
+   "quellen": [
+    "TED"
+   ],
+   "delta": "geändert",
+   "aenderung": "Frist geändert: 2026-12-11 → 2026-12-14"
+  },
+  {
+   "quelle": "TED",
+   "id": "TED-862664-2026",
+   "titel": "On-Demand-Verkehr \"FLEX\"",
+   "auftraggeber": "Rheingau-Taunus-Verkehrsgesellschaft mbH",
+   "art": "Vorinformation",
+   "verfahren": "pin-tran",
+   "nuts": [
+    "DE71D"
+   ],
+   "plz": [],
+   "orte": [
+    "Taunusstein"
+   ],
+   "region": "Rheingau-Taunus-Kreis",
+   "prioritaet": 3,
+   "cpv": [
+    "60112000",
+    "60140000",
+    "60112000",
+    "60140000"
+   ],
+   "bereich": "Straße",
+   "frist": "",
+   "frist_quelle": "",
+   "wert": null,
+   "lose": null,
+   "veroeffentlicht": "2026-12-11",
+   "link": "https://ted.europa.eu/de/notice/862664-2026/html",
+   "beschreibung": "",
+   "entfernung_km": 44,
+   "ort_genauigkeit": "Kreismitte (ungefähr)",
+   "frist_status": "unbekannt",
+   "key": "c6f50bb1fb912ba9",
    "quellen": [
     "TED"
    ],

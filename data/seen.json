@@ -128,12 +128,12 @@
   "zuletzt": "2026-12-10"
  },
  "17c90e6c04231a34": {
-  "fp": "0d530bb9ac6d",
+  "fp": "626e338594c0",
   "erstmals": "2026-11-12",
-  "frist": "2026-12-11",
+  "frist": "2026-12-14",
   "art": "Ausschreibung",
   "titel": "Ausschreibung öffentlicher Personenverkehrsdienste im Linienbedarfsverkehr (On-Demand-Verkehr) im Main-Kinzig-Kreis und in der Stadt Hanau - zwei Gebietslose",
-  "zuletzt": "2026-12-03"
+  "zuletzt": "2026-12-11"
  },
  "da691966e43fb33c": {
   "fp": "b0f27c0a08ec",
@@ -173,7 +173,7 @@
   "frist": "",
   "art": "Vorinformation",
   "titel": "Vergabe Bündel K",
-  "zuletzt": "2026-12-10"
+  "zuletzt": "2026-12-11"
  },
  "c47434135dfd0fbd": {
   "fp": "3eccbd29734f",
@@ -181,6 +181,14 @@
   "frist": "2026-09-25",
   "art": "Ausschreibung",
   "titel": "Bundesweiter DFS-Niederlassungsverkehr",
-  "zuletzt": "2026-12-10"
+  "zuletzt": "2026-12-11"
+ },
+ "c6f50bb1fb912ba9": {
+  "fp": "e208a080ce60",
+  "erstmals": "2026-12-11",
+  "frist": "",
+  "art": "Vorinformation",
+  "titel": "On-Demand-Verkehr \"FLEX\"",
+  "zuletzt": "2026-12-11"
  }
 }
