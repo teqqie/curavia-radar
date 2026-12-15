@@ -1,5 +1,132 @@
 [
  {
+  "erstellt": "2026-12-15T12:03:44+00:00",
+  "gepruefte_quellen": [
+   "datenservice",
+   "ted"
+  ],
+  "eintraege": [
+   {
+    "quelle": "TED",
+    "id": "TED-868794-2026",
+    "titel": "Vergabeverfahren 2028-WTK-Wetterau",
+    "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
+    "art": "Ausschreibung",
+    "verfahren": "cn-standard",
+    "nuts": [
+     "DE719",
+     "DE71E",
+     "DE721",
+     "DE725"
+    ],
+    "plz": [],
+    "orte": [
+     "Hofheim am Taunus"
+    ],
+    "region": "Main-Kinzig-Kreis, Wetteraukreis, Landkreis Gießen, Vogelsbergkreis",
+    "prioritaet": 1,
+    "cpv": [
+     "60112000",
+     "60112000"
+    ],
+    "bereich": "Straße",
+    "frist": "2027-01-28",
+    "frist_quelle": "TED",
+    "wert": null,
+    "lose": null,
+    "veroeffentlicht": "2026-12-15",
+    "link": "https://ted.europa.eu/de/notice/868794-2026/html",
+    "beschreibung": "",
+    "entfernung_km": 22,
+    "ort_genauigkeit": "Kreismitte (ungefähr)",
+    "frist_status": "offen",
+    "key": "587713c73127f4e3",
+    "quellen": [
+     "TED"
+    ],
+    "delta": "neu"
+   },
+   {
+    "quelle": "TED",
+    "id": "TED-868983-2026",
+    "titel": "Vergabeverfahren 2028-LGI-X-MHO",
+    "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
+    "art": "Ausschreibung",
+    "verfahren": "cn-standard",
+    "nuts": [
+     "DE71E",
+     "DE721",
+     "DE724",
+     "DE725"
+    ],
+    "plz": [],
+    "orte": [
+     "Hofheim am Taunus"
+    ],
+    "region": "Wetteraukreis, Landkreis Gießen, Marburg-Biedenkopf, Vogelsbergkreis",
+    "prioritaet": 1,
+    "cpv": [
+     "60112000",
+     "60112000"
+    ],
+    "bereich": "Straße",
+    "frist": "2027-01-28",
+    "frist_quelle": "TED",
+    "wert": null,
+    "lose": null,
+    "veroeffentlicht": "2026-12-15",
+    "link": "https://ted.europa.eu/de/notice/868983-2026/html",
+    "beschreibung": "",
+    "entfernung_km": 22,
+    "ort_genauigkeit": "Kreismitte (ungefähr)",
+    "frist_status": "offen",
+    "key": "9bd74b6c2dc57e80",
+    "quellen": [
+     "TED"
+    ],
+    "delta": "neu"
+   },
+   {
+    "quelle": "TED",
+    "id": "TED-869006-2026",
+    "titel": "Vergabeverfahren 2028-LGI-SO",
+    "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
+    "art": "Ausschreibung",
+    "verfahren": "cn-standard",
+    "nuts": [
+     "DE71E",
+     "DE721"
+    ],
+    "plz": [],
+    "orte": [
+     "Hofheim am Taunus"
+    ],
+    "region": "Wetteraukreis, Landkreis Gießen",
+    "prioritaet": 1,
+    "cpv": [
+     "60112000",
+     "60112000"
+    ],
+    "bereich": "Straße",
+    "frist": "2027-01-28",
+    "frist_quelle": "TED",
+    "wert": null,
+    "lose": null,
+    "veroeffentlicht": "2026-12-15",
+    "link": "https://ted.europa.eu/de/notice/869006-2026/html",
+    "beschreibung": "",
+    "entfernung_km": 22,
+    "ort_genauigkeit": "Kreismitte (ungefähr)",
+    "frist_status": "offen",
+    "key": "dfb5fc4b2d6bed95",
+    "quellen": [
+     "TED"
+    ],
+    "delta": "neu"
+   }
+  ]
+ },
+ {
   "erstellt": "2026-12-14T05:42:30+00:00",
   "gepruefte_quellen": [
    "datenservice",
@@ -589,13 +716,5 @@
     "delta": "neu"
    }
   ]
- },
- {
-  "erstellt": "2026-11-29T22:11:05+00:00",
-  "gepruefte_quellen": [
-   "datenservice",
-   "ted"
-  ],
-  "eintraege": []
  }
 ]
