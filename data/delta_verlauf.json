@@ -1,5 +1,12 @@
 [
  {
+  "erstellt": "2026-12-16T22:39:12+00:00",
+  "gepruefte_quellen": [
+   "ted"
+  ],
+  "eintraege": []
+ },
+ {
   "erstellt": "2026-12-16T07:24:22+00:00",
   "gepruefte_quellen": [
    "datenservice",
@@ -629,13 +636,5 @@
     "delta": "neu"
    }
   ]
- },
- {
-  "erstellt": "2026-12-02T13:07:45+00:00",
-  "gepruefte_quellen": [
-   "datenservice",
-   "ted"
-  ],
-  "eintraege": []
  }
 ]
