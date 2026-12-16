@@ -2,32 +2,32 @@
  "datenservice": {
   "status": "erfolgreich",
   "geprueft_tage": [
-   "2026-12-14"
+   "2026-12-15"
   ],
   "fehlgeschlagen": [],
   "noch_nicht_verfuegbar": [],
   "nicht_verfuegbar_tage": [],
   "failed_days": [],
-  "last_ok_day": "2026-12-14",
-  "bekanntmachungen_gelesen": 72,
-  "treffer": 0,
-  "lauf": "2026-12-15T12:03:44+00:00",
-  "letzte_erfolgreiche_aktualisierung": "2026-12-15T12:03:44+00:00"
+  "last_ok_day": "2026-12-15",
+  "bekanntmachungen_gelesen": 386,
+  "treffer": 3,
+  "lauf": "2026-12-16T07:24:22+00:00",
+  "letzte_erfolgreiche_aktualisierung": "2026-12-16T07:24:22+00:00"
  },
  "ted": {
   "status": "erfolgreich",
-  "seit": "2026-12-12",
-  "bekanntmachungen_gelesen": 3,
+  "seit": "2026-12-13",
+  "bekanntmachungen_gelesen": 6,
   "treffer": 3,
-  "last_ok_day": "2026-12-15",
-  "lauf": "2026-12-15T12:03:44+00:00",
-  "letzte_erfolgreiche_aktualisierung": "2026-12-15T12:03:44+00:00"
+  "last_ok_day": "2026-12-16",
+  "lauf": "2026-12-16T07:24:22+00:00",
+  "letzte_erfolgreiche_aktualisierung": "2026-12-16T07:24:22+00:00"
  },
- "erstellt": "2026-12-15T12:03:44+00:00",
+ "erstellt": "2026-12-16T07:24:22+00:00",
  "gesamtstatus": "erfolgreich",
  "gueltig": true,
  "hinweis": "delta.json enthält nur Treffer der Quellen mit Status erfolgreich/teilweise. Quellen mit 'nicht erreichbar' wurden in diesem Lauf NICHT geprüft.",
- "delta_anzahl": 3,
+ "delta_anzahl": 0,
  "nacherfassung_tage": null,
  "plz_geodaten": {
   "status": "erfolgreich",
