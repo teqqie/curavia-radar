@@ -1,59 +1,9 @@
 {
- "erstellt": "2026-12-17T19:46:34+00:00",
+ "erstellt": "2026-12-18T19:48:53+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
   "ted"
  ],
- "eintraege": [
-  {
-   "quelle": "TED",
-   "id": "TED-880123-2026",
-   "titel": "Polen – Organisation von Messen und Ausstellungen – Kompleksowa organizacja wyjazdów na wydarzenia targowo-konferencyjne do Niemiec, Turcji i Włoch w ramach projektu Małopolska GO!",
-   "auftraggeber": "Małopolska Agencja Rozwoju Regionalnego S.A.",
-   "art": "Ausschreibung",
-   "verfahren": "cn-standard",
-   "nuts": [
-    "DE712",
-    "ITA",
-    "ITH55",
-    "PL213",
-    "POL",
-    "TR100",
-    "TUR"
-   ],
-   "plz": [],
-   "orte": [
-    "Bolonia",
-    "Frankfurt nad Menem",
-    "Istambuł"
-   ],
-   "region": "Frankfurt am Main, ITA, ITH55, PL213, POL, TR100, TUR",
-   "prioritaet": 2,
-   "cpv": [
-    "79956000",
-    "79952000",
-    "55120000",
-    "55300000",
-    "60000000",
-    "63000000"
-   ],
-   "bereich": "Straße",
-   "frist": "2027-01-21",
-   "frist_quelle": "TED",
-   "wert": null,
-   "lose": null,
-   "veroeffentlicht": "2026-12-17",
-   "link": "https://ted.europa.eu/de/notice/880123-2026/html",
-   "beschreibung": "",
-   "entfernung_km": 17,
-   "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "offen",
-   "key": "f4d79d0d1637906f",
-   "quellen": [
-    "TED"
-   ],
-   "delta": "neu"
-  }
- ]
+ "eintraege": []
 }
