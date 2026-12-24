@@ -96,12 +96,12 @@
   "zuletzt": "2026-10-29"
  },
  "c6a919773a676daf": {
-  "fp": "2c9fc99dc855",
+  "fp": "c49b4f376eb7",
   "erstmals": "2026-10-29",
-  "frist": "2027-02-12",
+  "frist": "2027-06-30",
   "art": "Ausschreibung",
   "titel": "Vergabeverfahren 2031 Niddertal",
-  "zuletzt": "2026-10-29"
+  "zuletzt": "2026-12-24"
  },
  "186699db12049806": {
   "fp": "9e593cd17100",
@@ -229,7 +229,7 @@
   "frist": "",
   "art": "Vorinformation",
   "titel": "On-Demand-Verkehr \"EMIL Idstein\"",
-  "zuletzt": "2026-12-23"
+  "zuletzt": "2026-12-24"
  },
  "ac70519bf627c00e": {
   "fp": "e41b80646908",
@@ -237,6 +237,14 @@
   "frist": "",
   "art": "Vorinformation",
   "titel": "On-Demand-Verkehr \"EMIL Taunusstein\"",
-  "zuletzt": "2026-12-23"
+  "zuletzt": "2026-12-24"
+ },
+ "57f66a2d72e653fd": {
+  "fp": "0622aed99f57",
+  "erstmals": "2026-12-24",
+  "frist": "2027-02-01",
+  "art": "Ausschreibung",
+  "titel": "Beförderungsleistungen im freigestellten Schülerverkehr als Subunternehmer der KRN Kommunalverkehr Rhein-Nahe GmbH für den Landkreis Mainz-Bingen | Offenes Verfahren nach der VgV",
+  "zuletzt": "2026-12-24"
  }
 }
