@@ -1,91 +1,9 @@
 {
- "erstellt": "2026-12-24T20:41:12+00:00",
+ "erstellt": "2026-12-25T20:36:16+00:00",
  "gueltig": true,
  "gepruefte_quellen": [
   "datenservice",
   "ted"
  ],
- "eintraege": [
-  {
-   "quelle": "TED",
-   "id": "TED-901699-2026",
-   "titel": "Vergabeverfahren 2031 Niddertal",
-   "auftraggeber": "Rhein-Main-Verkehrsverbund GmbH",
-   "art": "Ausschreibung",
-   "verfahren": "cn-standard",
-   "nuts": [
-    "DE712",
-    "DE719",
-    "DE71E"
-   ],
-   "plz": [],
-   "orte": [
-    "Hofheim am Taunus"
-   ],
-   "region": "Frankfurt am Main, Main-Kinzig-Kreis, Wetteraukreis",
-   "prioritaet": 1,
-   "cpv": [
-    "60210000",
-    "60210000"
-   ],
-   "bereich": "Schiene",
-   "frist": "2027-06-30",
-   "frist_quelle": "TED",
-   "wert": null,
-   "lose": null,
-   "veroeffentlicht": "2026-12-24",
-   "link": "https://ted.europa.eu/de/notice/901699-2026/html",
-   "beschreibung": "",
-   "entfernung_km": 17,
-   "ort_genauigkeit": "Kreismitte (ungefähr)",
-   "frist_status": "offen",
-   "key": "c6a919773a676daf",
-   "quellen": [
-    "TED"
-   ],
-   "delta": "geändert",
-   "aenderung": "Frist geändert: 2027-02-12 → 2027-06-30"
-  },
-  {
-   "quelle": "TED",
-   "id": "TED-900792-2026",
-   "titel": "Beförderungsleistungen im freigestellten Schülerverkehr als Subunternehmer der KRN Kommunalverkehr Rhein-Nahe GmbH für den Landkreis Mainz-Bingen | Offenes Verfahren nach der VgV",
-   "auftraggeber": "KRN Kommunalverkehr Rhein-Nahe GmbH",
-   "art": "Ausschreibung",
-   "verfahren": "cn-standard",
-   "nuts": [
-    "DEB3J"
-   ],
-   "plz": [],
-   "orte": [
-    "Landkreis Mainz-Bingen"
-   ],
-   "region": "Mainz-Bingen",
-   "prioritaet": 3,
-   "cpv": [
-    "60130000",
-    "60130000",
-    "60130000",
-    "60130000",
-    "60130000",
-    "60130000"
-   ],
-   "bereich": "Straße",
-   "frist": "2027-02-01",
-   "frist_quelle": "TED",
-   "wert": null,
-   "lose": null,
-   "veroeffentlicht": "2026-12-24",
-   "link": "https://ted.europa.eu/de/notice/900792-2026/html",
-   "beschreibung": "",
-   "entfernung_km": 56,
-   "ort_genauigkeit": "Kreismitte (ungefähr), Kreis reicht ggf. in den 50-km-Umkreis",
-   "frist_status": "offen",
-   "key": "57f66a2d72e653fd",
-   "quellen": [
-    "TED"
-   ],
-   "delta": "neu"
-  }
- ]
+ "eintraege": []
 }
