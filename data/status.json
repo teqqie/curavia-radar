@@ -2,28 +2,28 @@
  "datenservice": {
   "status": "erfolgreich",
   "geprueft_tage": [
-   "2026-12-30"
+   "2026-12-31"
   ],
   "fehlgeschlagen": [],
   "noch_nicht_verfuegbar": [],
   "nicht_verfuegbar_tage": [],
   "failed_days": [],
-  "last_ok_day": "2026-12-30",
-  "bekanntmachungen_gelesen": 296,
+  "last_ok_day": "2026-12-31",
+  "bekanntmachungen_gelesen": 164,
   "treffer": 0,
-  "lauf": "2026-12-31T21:25:54+00:00",
-  "letzte_erfolgreiche_aktualisierung": "2026-12-31T21:25:54+00:00"
+  "lauf": "2027-01-01T21:43:01+00:00",
+  "letzte_erfolgreiche_aktualisierung": "2027-01-01T21:43:01+00:00"
  },
  "ted": {
   "status": "erfolgreich",
-  "seit": "2026-12-28",
+  "seit": "2026-12-29",
   "bekanntmachungen_gelesen": 1,
   "treffer": 0,
-  "last_ok_day": "2026-12-31",
-  "lauf": "2026-12-31T21:25:54+00:00",
-  "letzte_erfolgreiche_aktualisierung": "2026-12-31T21:25:54+00:00"
+  "last_ok_day": "2027-01-01",
+  "lauf": "2027-01-01T21:43:01+00:00",
+  "letzte_erfolgreiche_aktualisierung": "2027-01-01T21:43:01+00:00"
  },
- "erstellt": "2026-12-31T21:25:54+00:00",
+ "erstellt": "2027-01-01T21:43:01+00:00",
  "gesamtstatus": "erfolgreich",
  "gueltig": true,
  "hinweis": "delta.json enthält nur Treffer der Quellen mit Status erfolgreich/teilweise. Quellen mit 'nicht erreichbar' wurden in diesem Lauf NICHT geprüft.",
